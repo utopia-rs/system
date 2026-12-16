@@ -158,6 +158,18 @@ match system.memory_available() {
 }
 ```
 
+## Contributing
+
+Development happens in [appwrite/appwrite](https://github.com/appwrite/appwrite), where this crate lives at [`crates/utopia/system`](https://github.com/appwrite/appwrite/tree/main/crates/utopia/system). Run these commands from a checkout of it. The [contributing guide](https://utopia-rs.dev/contributing) covers each step.
+
+### Test
+
+```bash
+cargo test -p utopia-system
+cargo clippy -p utopia-system --all-targets -- -D warnings
+cargo fmt --all --check
+```
+
 ## License
 
 BSD-3-Clause. See [LICENSE](LICENSE).
